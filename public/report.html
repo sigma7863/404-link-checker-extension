@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>404 Scan Report</title>
+    <link rel="stylesheet" href="report.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <h1>Same-Site Link Scan Report</h1>
+      <p id="summaryText"></p>
+      <p id="infoText" class="info"></p>
+
+      <table id="resultTable">
+        <thead>
+          <tr>
+            <th>Status</th>
+            <th>URL</th>
+            <th>Anchor Text</th>
+            <th>Error</th>
+          </tr>
+        </thead>
+        <tbody id="resultBody"></tbody>
+      </table>
+    </main>
+
+    <script src="report.js" type="module"></script>
+  </body>
+</html>

@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "Same-Site 404 Checker",
+  "version": "1.0.0",
+  "description": "Checks links on the current page and shows same-site 404/4xx/5xx results in a new tab.",
+  "permissions": ["storage", "tabs", "scripting"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "service_worker.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "Run 404 Scan"
+  },
+  "options_page": "options.html",
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content_script.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["report.html", "report.js", "report.css"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
